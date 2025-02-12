@@ -1,14 +1,12 @@
+import { ColorfulMessage } from "./components/ColorfulMessage";
+
 export const App = () => {
     const onClickButton = () => alert("テストです");
-    const contentStyle = {
-        color: "blue",
-        fontSize: "20px"
-    }
-
     return(
       <>
         <h1 style={{color: "red"}}>こんにちは!</h1>
-        <p style={contentStyle}>お元気ですか？</p>
+        <ColorfulMessage color="blue">お元気ですか？</ColorfulMessage> 
+        <ColorfulMessage color="green">元気です</ColorfulMessage> 
         <button onClick={onClickButton}>ボタン</button>
       </>
     )  
