@@ -1,13 +1,13 @@
 import { ColorfulMessage } from "./components/ColorfulMessage";
+import { Counter } from "./components/Counter";
 
 export const App = () => {
-    const onClickButton = () => alert("テストです");
-    return(
-      <>
-        <h1 style={{color: "red"}}>こんにちは!</h1>
-        <ColorfulMessage color="blue">お元気ですか？</ColorfulMessage> 
-        <ColorfulMessage color="green">元気です</ColorfulMessage> 
-        <button onClick={onClickButton}>ボタン</button>
-      </>
-    )  
-  }
+  return (
+    <>
+      <h1 style={{ color: "red" }}>こんにちは!</h1>
+      <ColorfulMessage color="blue">お元気ですか？</ColorfulMessage>
+      <ColorfulMessage color="green">元気です</ColorfulMessage>
+      <Counter />
+    </>
+  );
+};
